@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "db": { "command": "npx", "args": ["-y", "@acme/db-mcp@2.3.1"] }
+  }
+}
